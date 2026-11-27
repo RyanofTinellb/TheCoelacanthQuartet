@@ -14,6 +14,7 @@ imes:
 languages: c:\users\ryan\tinellbianlanguages\www\data\assets\languages.yml
 links:
   lang: c:\users\ryan\tinellbianlanguages\www\data\assets\languages.yml
+  season: c:\users\ryan\tinellbianlanguages\thecoelacanthquartet\data\assets\seasons.glk
 locations:
   directory: c:\users\ryan\tinellbianlanguages\thecoelacanthquartet
   page404: c:\users\ryan\tinellbianlanguages\thecoelacanthquartet\404.html

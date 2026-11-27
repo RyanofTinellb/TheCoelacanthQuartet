@@ -36,9 +36,12 @@ message:
     size: 80
   type: div
 season:
-  open: <span class="season" title="
+  close: </dfn>
+  open: <dfn class="season" title="
+  param:
+    string: $lookup$|$node$
+    category: season
   pipe: '">'
-  type: span
 stars:
   key: Alt-s
   props:
